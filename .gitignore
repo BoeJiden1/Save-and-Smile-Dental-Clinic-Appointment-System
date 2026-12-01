@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+# Local/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Application secrets and local authentication state
+credentials.json
+**/credentials.json
+token.pickle
+**/token.pickle
+
+# Logs and generated files
+*.log
+*.tmp
+tempCodeRunnerFile.py
+
+# Local database exports/backups
+*.sqlite
+*.sqlite3
+*.db
+*.sql.bak
